@@ -1,0 +1,17 @@
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vs/
+*.csproj.user
